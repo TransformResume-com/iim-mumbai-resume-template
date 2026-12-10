@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-mumbai-resume-template?ref=github)
 
-![IIM Mumbai Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22148-b247-7729-9bc5-a762ad846eb2/1796188047334.webp)
+![IIM Mumbai Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22148-b247-7729-9bc5-a762ad846eb2/1796188047334.webp)
 
 [Download the sample PDF](iim-mumbai-resume-template.pdf)
 
