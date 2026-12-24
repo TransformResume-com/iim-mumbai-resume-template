@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-mumbai-resume-template?ref=github)
 
-![IIM Mumbai Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22148-b247-7729-9bc5-a762ad846eb2/1796188047334.webp)
+![IIM Mumbai Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22148-b247-7729-9bc5-a762ad846eb2/1798127167683.webp)
 
 [Download the sample PDF](iim-mumbai-resume-template.pdf)
 
@@ -12,6 +12,14 @@ IIM Mumbai Resume Template. A two-page A4 academic-style resume for IIM Mumbai P
 - Education table, academic achievements, work experience
 - Fellowships and internships, publications and paper presentations
 - Conferences, workshops and short courses, language and other details
+
+## Who this is for
+
+Students and graduates of IIM Mumbai writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+IIM Mumbai resume template, IIM Mumbai resume, IIM Mumbai CV, A4 resume template, free resume template, resume PDF download, online resume builder.
 
 ## What is Transform Resume
 
